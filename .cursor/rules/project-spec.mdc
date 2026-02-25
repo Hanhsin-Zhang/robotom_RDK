@@ -1,0 +1,6 @@
+---
+alwaysApply: true
+---
+
+这是一个ROS2包的路径，在RDK X5硬件+ubuntu2204+tros humble环境下，包应当使用python完成大部分编写。
+使用中文进行回复
